@@ -1,5 +1,21 @@
 [
   {
+    "id": 1796448219492,
+    "journal": "Journal of Finance",
+    "level": "Q1",
+    "region": "foreign",
+    "quarter": "Q1",
+    "title": "Higher‐Moment Risk",
+    "downloads": 0,
+    "publishDate": "2026-12-04",
+    "abstractCN": "暂无中文摘要",
+    "abstractEN": "ABSTRACT\n                  We study time variation in the shape of the distribution of stock returns. In a global sample covering 17 countries, returns are more left‐skewed and fat‐tailed during good times than during bad times. This pattern creates procyclical variation in conditional tail risk, which is the risk of losing several conditional standard deviations of returns. The variation in higher‐moment risk is hard to reconcile with the idea that disaster risk is elevated in bad times, which ",
+    "innovation": "请查看原文了解创新点",
+    "pdfUrl": "https://doi.org/10.1111/jofi.70107",
+    "officialUrl": "https://doi.org/10.1111/jofi.70107",
+    "downloadUrl": "https://doi.org/10.1111/jofi.70107"
+  },
+  {
     "id": 1796386342129,
     "journal": "Strategic Management Journal",
     "level": "Q1",
