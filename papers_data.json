@@ -1,5 +1,21 @@
 [
   {
+    "id": 1797417630565,
+    "journal": "Accounting Review",
+    "level": "Q1",
+    "region": "foreign",
+    "quarter": "Q1",
+    "title": "The Accounting Talent Pipeline Decline and Audit Firm Recruiting Patterns",
+    "downloads": 0,
+    "publishDate": "2026-12-15",
+    "abstractCN": "暂无中文摘要",
+    "abstractEN": "ABSTRACT\n                  We document shifts in the supply of accounting graduates across United States regions and examine how audit firms adapted their recruiting strategies in response. Using granular data from Revelio Labs, we identify accounting graduates, their universities, and the audit offices that hire them. We find substantial heterogeneity in both graduate supply trends and recruiting patterns. Without corresponding decreases in demand for auditors, firms increased recruiting from n",
+    "innovation": "请查看原文了解创新点",
+    "pdfUrl": "https://doi.org/10.2308/tar-2024-0650",
+    "officialUrl": "https://doi.org/10.2308/tar-2024-0650",
+    "downloadUrl": "https://doi.org/10.2308/tar-2024-0650"
+  },
+  {
     "id": 1797356758796,
     "journal": "Journal of International Business Studies",
     "level": "Q1",
@@ -942,6 +958,38 @@
     "pdfUrl": "https://doi.org/10.1287/mnsc.2024.07404",
     "officialUrl": "https://doi.org/10.1287/mnsc.2024.07404",
     "downloadUrl": "https://doi.org/10.1287/mnsc.2024.07404"
+  },
+  {
+    "id": 1797417647478,
+    "journal": "Academy of Management Journal",
+    "level": "Q1",
+    "region": "foreign",
+    "quarter": "Q1",
+    "title": "Information Exchange in Negotiations: Trust Level, Trust Radius, and Harmony Concern in East Asia versus West",
+    "downloads": 0,
+    "publishDate": "2026-12-01",
+    "abstractCN": "暂无中文摘要",
+    "abstractEN": "No abstract available",
+    "innovation": "请查看原文了解创新点",
+    "pdfUrl": "https://doi.org/10.5465/amj.2023.0052",
+    "officialUrl": "https://doi.org/10.5465/amj.2023.0052",
+    "downloadUrl": "https://doi.org/10.5465/amj.2023.0052"
+  },
+  {
+    "id": 1797417647477,
+    "journal": "Academy of Management Journal",
+    "level": "Q1",
+    "region": "foreign",
+    "quarter": "Q1",
+    "title": "Pipelines and Sprinkler Systems: Documenting the Speed–Flexibility Tradeoff in How Jobs Shape Promotion",
+    "downloads": 0,
+    "publishDate": "2026-12-01",
+    "abstractCN": "暂无中文摘要",
+    "abstractEN": "No abstract available",
+    "innovation": "请查看原文了解创新点",
+    "pdfUrl": "https://doi.org/10.5465/amj.2024.0582",
+    "officialUrl": "https://doi.org/10.5465/amj.2024.0582",
+    "downloadUrl": "https://doi.org/10.5465/amj.2024.0582"
   },
   {
     "id": 1796239363782,
