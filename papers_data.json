@@ -1,5 +1,21 @@
 [
   {
+    "id": 1798342758938,
+    "journal": "Journal of Marketing Research",
+    "level": "Q1",
+    "region": "foreign",
+    "quarter": "Q1",
+    "title": "EXPRESS: Bayesian Machine Learning Approach for Modeling Dynamic Consumer Preferences",
+    "downloads": 0,
+    "publishDate": "2026-12-25",
+    "abstractCN": "暂无中文摘要",
+    "abstractEN": "Predicting consumer preferences in dynamic markets is crucial in marketing. Existing methods for modeling dynamic heterogeneity either use restrictive individual-level preference trajectories or, as in recent Gaussian process-based approaches, induce unimodal population heterogeneity distributions. This can prevent them from capturing the growth, decline, or divergence of consumer segments over time. We introduce a novel Bayesian nonparametric machine learning framework that leverages a dependen",
+    "innovation": "请查看原文了解创新点",
+    "pdfUrl": "https://doi.org/10.1177/00222437261522405",
+    "officialUrl": "https://doi.org/10.1177/00222437261522405",
+    "downloadUrl": "https://doi.org/10.1177/00222437261522405"
+  },
+  {
     "id": 1798171102487,
     "journal": "Management Science",
     "level": "Q1",
